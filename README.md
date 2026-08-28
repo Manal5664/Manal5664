@@ -91,11 +91,9 @@ Agentic AI and RAG-based evidence investigation platform with provenance-aware s
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Manal5664&theme=github-dark&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Manal5664&theme=github-dark-blue&hide_border=true"/>
+
 </div>
-
-<div align="center">
-
 ### Let's Connect
 
 <a href="https://portfolio-po48lu3do-manal-asghars-projects.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/manal-asghar-967ba62a3/">LinkedIn</a> · <a href="https://github.com/Manal5664">GitHub</a> · <a href="mailto:manal.atif2021@gmail.com">Email</a>
