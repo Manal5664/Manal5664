@@ -31,11 +31,12 @@ Building practical software and intelligent, data-driven applications.
 
 </div>
 
-* 🎓 Pursuing a **Master of Computer Science in Data Science**
-* 👩‍🏫 Faculty Member at **Aptech Learning**
-* 🤖 Teaching **AI, Machine Learning, Deep Learning, Flask, and Software Development**
-* 🧠 Exploring **LLMs, Generative AI, RAG, NLP, and Agentic AI**
-* 💻 Building practical **AI-powered and full-stack applications**
+- Pursuing a **Master of Computer Science in Data Science**
+- Faculty Member at **Aptech Learning**
+- Teaching **Python, Machine Learning, Deep Learning, AI, Flask, and Software Development**
+- Working on **Data Science, Big Data, Apache Spark, MongoDB, and Machine Learning projects**
+- Exploring **LLMs, Generative AI, RAG, NLP, and Agentic AI**
+- Building practical **AI-powered, data-driven, and full-stack applications**
 
 ---
 
@@ -45,12 +46,29 @@ Building practical software and intelligent, data-driven applications.
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python,flask,fastapi,react,js,html,css,bootstrap,php,laravel,mysql,postgres,docker,git,github,tensorflow,pytorch&perline=9"/>
+<img src="https://skillicons.dev/icons?i=python,flask,fastapi,react,js,html,css,bootstrap,php,laravel,mysql,mongodb,docker,git,github,tensorflow,pytorch&perline=9"/>
 
 <br/><br/>
 
 </div>
 
+### Data Science & Machine Learning
+
+`Pandas` `NumPy` `Scikit-learn` `Data Cleaning` `Feature Engineering` `Data Visualization` `Supervised Learning` `Unsupervised Learning` `KMeans` `Time Series Analysis`
+
+### AI & Deep Learning
+
+`PyTorch` `TensorFlow` `CNN` `RNN` `Generative AI` `LLMs` `Fine-tuning` `LangChain` `RAG` `Hugging Face` `NLTK` `SpaCy`
+
+### Big Data & Data Engineering
+
+`Apache Spark` `PySpark` `Hadoop Concepts` `HDFS Concepts` `Big Data Processing` `Data Pipelines` `MongoDB`
+
+### Backend & DevOps
+
+`FastAPI` `Flask` `REST APIs` `Redis` `Celery` `Docker` `Docker Compose` `Git` `GitHub`
+
+---
 
 <div align="center">
 
@@ -58,7 +76,33 @@ Building practical software and intelligent, data-driven applications.
 
 </div>
 
-### 🛡️ VisionGuard AI
+### EarthScape Climate Intelligence Platform
+
+Full-stack climate intelligence and Big Data analytics platform for climate data processing, visualization, anomaly monitoring, and machine learning-based weather forecasting.
+
+**Tech:** Python, FastAPI, React, MongoDB, Redis, Celery, Docker, Scikit-learn, Pandas, NumPy
+
+The project demonstrates Hadoop/HDFS concepts through a simulated HDFS implementation.
+
+<a href="https://github.com/Manal5664/Earthscape-climate-intelligence">
+  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### StockPulse
+
+Data Science and Machine Learning project for detecting unusual patterns and anomalies in stock market time-series data using feature engineering, visualization, Apache Spark, PySpark, and KMeans clustering.
+
+**Tech:** Python, Apache Spark, PySpark, KMeans, Pandas, NumPy, MongoDB, Docker
+
+<a href="https://github.com/Manal5664/StockPulse-Anomaly-Detection">
+  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### VisionGuard AI
 
 AI-powered computer vision security system with YOLO person detection, ByteTrack tracking, user-defined intrusion zones, FastAPI, React, PostgreSQL, and Docker.
 
@@ -66,9 +110,9 @@ AI-powered computer vision security system with YOLO person detection, ByteTrack
   <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/>
+<br/><br/>
 
-### 🔎 EvidenceAI
+### EvidenceAI
 
 Agentic AI and RAG-based evidence investigation platform with provenance-aware synthesis, GraphRAG, Google Gemini, FastAPI, PostgreSQL, and Docker.
 
@@ -81,6 +125,7 @@ Agentic AI and RAG-based evidence investigation platform with provenance-aware s
 </a>
 
 ---
+
 <div align="center">
 
 ## GitHub Stats
@@ -94,8 +139,16 @@ Agentic AI and RAG-based evidence investigation platform with provenance-aware s
 <img src="https://streak-stats.demolab.com?user=Manal5664&theme=github-dark-blue&hide_border=true"/>
 
 </div>
-### Let's Connect
 
-<a href="https://portfolio-po48lu3do-manal-asghars-projects.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/manal-asghar-967ba62a3/">LinkedIn</a> · <a href="https://github.com/Manal5664">GitHub</a> · <a href="mailto:manal.atif2021@gmail.com">Email</a>
+---
+
+<div align="center">
+
+## Let's Connect
+
+<a href="https://portfolio-po48lu3do-manal-asghars-projects.vercel.app/">Portfolio</a> ·
+<a href="https://www.linkedin.com/in/manal-asghar-967ba62a3/">LinkedIn</a> ·
+<a href="https://github.com/Manal5664">GitHub</a> ·
+<a href="mailto:manal.atif2021@gmail.com">Email</a>
 
 </div>
