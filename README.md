@@ -50,23 +50,17 @@ Building practical software and intelligent, data-driven applications.
 
 <br/><br/>
 
+### Data Science, AI & Big Data
+
+**Pandas** · **NumPy** · **Scikit-learn** · **PySpark** · **Apache Spark** · **Machine Learning** · **Deep Learning**
+
+**Hadoop Concepts** · **HDFS Concepts** · **Generative AI** · **LLMs** · **LangChain** · **RAG**
+
+<br/>
+
 </div>
 
-### Data Science & Machine Learning
-
-`Pandas` `NumPy` `Scikit-learn` `Data Cleaning` `Feature Engineering` `Data Visualization` `Supervised Learning` `Unsupervised Learning` `KMeans` `Time Series Analysis`
-
-### AI & Deep Learning
-
-`PyTorch` `TensorFlow` `CNN` `RNN` `Generative AI` `LLMs` `Fine-tuning` `LangChain` `RAG` `Hugging Face` `NLTK` `SpaCy`
-
-### Big Data & Data Engineering
-
-`Apache Spark` `PySpark` `Hadoop Concepts` `HDFS Concepts` `Big Data Processing` `Data Pipelines` `MongoDB`
-
-### Backend & DevOps
-
-`FastAPI` `Flask` `REST APIs` `Redis` `Celery` `Docker` `Docker Compose` `Git` `GitHub`
+---
 
 ---
 
