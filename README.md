@@ -140,7 +140,7 @@ Agentic AI and RAG-based evidence investigation platform with provenance-aware s
 
 ## Let's Connect
 
-<a href="https://portfolio-po48lu3do-manal-asghars-projects.vercel.app/">Portfolio</a> ·
+<a href="https://portfolio-59875fofz-manal-asghars-projects.vercel.app/">Portfolio</a> ·
 <a href="https://www.linkedin.com/in/manal-asghar-967ba62a3/">LinkedIn</a> ·
 <a href="https://github.com/Manal5664">GitHub</a> ·
 <a href="mailto:manal.atif2021@gmail.com">Email</a>
