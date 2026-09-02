@@ -32,7 +32,7 @@ Building practical software and intelligent, data-driven applications.
 </div>
 
 - Pursuing a **Master of Computer Science in Data Science**
-- Faculty Member at **Aptech Learning**
+- AI Instructor at **Aptech Learning**
 - Teaching **Python, Machine Learning, Deep Learning, AI, Flask, and Software Development**
 - Working on **Data Science, Big Data, Apache Spark, MongoDB, and Machine Learning projects**
 - Exploring **LLMs, Generative AI, RAG, NLP, and Agentic AI**
