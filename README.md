@@ -86,7 +86,7 @@ administration for efficient e-commerce operations.
 <a href="https://github.com/Manal5664/nisar-frame-collection">
   <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://ai-investigation-engine-production.up.railway.app/dashboard">
+<a href="https://nisarframecollection.com/">
   <img src="https://img.shields.io/badge/Live%20Demo-6C63FF?style=for-the-badge&logo=railway&logoColor=white"/>
 </a>
 
