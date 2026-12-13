@@ -69,7 +69,7 @@ Building practical software and intelligent, data-driven applications.
 
 </div>
 
-### Nisar's Frame Collection – E-Commerce Platform
+### Nisar's Frame Collection – MERN Stack E-Commerce Platform
 
 Full-stack e-commerce platform for premium decorative mirrors, 
 picture frames, and home décor, featuring product catalog management, 
