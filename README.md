@@ -69,6 +69,29 @@ Building practical software and intelligent, data-driven applications.
 
 </div>
 
+### Nisar's Frame Collection – E-Commerce Platform
+
+Full-stack e-commerce platform for premium decorative mirrors, 
+picture frames, and home décor, featuring product catalog management, 
+advanced search and filtering, shopping cart, checkout, order 
+management, and an interactive admin dashboard.
+
+**Tech:** React, Node.js, Express.js, MongoDB, Tailwind CSS, 
+Vite, REST APIs, JWT Authentication
+
+The platform provides a responsive shopping experience, secure 
+authentication, dynamic product management, and centralized 
+administration for efficient e-commerce operations.
+
+<a href="https://github.com/Manal5664/nisar-frame-collection">
+  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://ai-investigation-engine-production.up.railway.app/dashboard">
+  <img src="https://img.shields.io/badge/Live%20Demo-6C63FF?style=for-the-badge&logo=railway&logoColor=white"/>
+</a>
+
+<br/><br/>
+
 ### EarthScape Climate Intelligence Platform
 
 Full-stack climate intelligence and Big Data analytics platform for climate data processing, visualization, anomaly monitoring, and machine learning-based weather forecasting.
